@@ -1,0 +1,19 @@
+                  House Price Prediction Summary
+
+
+ This project focused on predicting house prices using machine learning techniques.
+The Housing dataset was cleaned and prepared by removing duplicate records, 
+handling missing values, and converting categorical variables into numerical form.
+Two models, Linear Regression and Random Forest Regressor, were trained and evaluated 
+to compare their performance.
+The analysis showed that factors such as area, number of bathrooms, parking spaces, and air 
+conditioning had a significant influence on house prices. Among the two models, Random Forest 
+performed better because it was able to capture complex relationships between the features and 
+the target variable.
+The visualizations helped identify patterns and understand how different features affect property 
+prices. Larger houses with modern facilities generally had higher market values.
+Overall, this project demonstrated that machine learning can be used to estimate fair property 
+prices and support better decision-making for buyers, sellers, and real estate businesses. 
+A recommendation for real estate companies is to focus on larger properties with premium amenities, 
+as they tend to generate higher value and profitability.
+
